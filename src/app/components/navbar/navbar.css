@@ -1,0 +1,20 @@
+nav{
+    background-color: #2C3E50;
+    color: #FFFFFF;
+}
+.weight{
+    color: #FFFFFF;
+    font-style: normal;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 48px;
+   
+}
+.nav-item .weight{
+    color: #FFFFFF;
+    font-style: normal;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 28px;
+   
+}

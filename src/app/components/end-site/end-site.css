@@ -1,0 +1,32 @@
+.ground {
+  background-color: #2C3E50;
+  /* margin-top: 180px; */
+ 
+}
+
+.footer-title {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.footer p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.social-icons .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  color: #2C3E50;
+  border-radius: 50%;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+
